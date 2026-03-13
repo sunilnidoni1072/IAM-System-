@@ -1,0 +1,5 @@
+{
+  "name": "IAM System Prototype",
+  "description": "A beginner-friendly Identity & Access Management system demonstrating RBAC, user lifecycle, and security principles.",
+  "requestFramePermissions": []
+}
